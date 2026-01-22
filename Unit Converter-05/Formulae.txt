@@ -1,0 +1,18 @@
+====================Formulae Used==========================
+
+1️⃣ Kilometers to Miles:
+                        miles = kilometers×0.621371
+
+
+2️⃣ Miles to Kilometers:
+                       kilometers = miles×1.60934
+
+
+3️⃣ Celsius to Fahrenheit:                        
+                         F=(C×9/5​)+32
+
+
+4️⃣ Fahrenheit to CelsiusL:
+                          C=(F−32)×5/9
+
+                          
